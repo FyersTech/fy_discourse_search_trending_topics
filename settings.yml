@@ -1,0 +1,12 @@
+trending_topic_ids:
+  type: string
+  default: ""
+  description: "Comma-separated Discourse topic IDs. Admin-managed. Maximum 6 IDs."
+section_title:
+  type: string
+  default: "Trending Topics"
+max_topics:
+  type: integer
+  default: 6
+  min: 1
+  max: 6
